@@ -1,0 +1,6 @@
+---
+project_name: "Project 4 - Cost Control Manager"
+environment_name: "dev"
+web_server_package: nginx
+web_server_service: nginx
+web_root: /usr/share/nginx/html

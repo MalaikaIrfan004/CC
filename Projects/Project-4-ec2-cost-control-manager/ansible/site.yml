@@ -1,0 +1,7 @@
+---
+- name: Configure Project 4 EC2 environments
+  hosts: managed_instances
+  become: true
+
+  roles:
+    - web_marker

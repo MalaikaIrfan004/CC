@@ -1,0 +1,25 @@
+{
+  "generated_at": "2026-12-27T12:00:00Z",
+  "last_refresh": "2026-12-27T17:00:00+05:00",
+  "timezone": "Asia/Karachi",
+  "environments": [
+    {
+      "environment": "dev",
+      "workspace": "dev",
+      "instance_id": "i-example",
+      "current_state": "running",
+      "status": "Running",
+      "schedule": "daily",
+      "start_at": "09:00",
+      "stop_at": "18:00",
+      "next_action": "Stop",
+      "scheduled_action_time": "2026-12-27T18:00:00+05:00",
+      "countdown_target": "2026-12-27T18:00:00+05:00",
+      "expires_at": "2027-12-31T23:59:00Z",
+      "destruction_status": "Awaiting approval",
+      "last_action_result": "No action recorded"
+    }
+  ],
+  "last_action": null,
+  "destroyed_history": []
+}

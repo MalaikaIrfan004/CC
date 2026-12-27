@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <title>Project 4 | EC2 Lifecycle Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <p class="eyebrow">CLOUD COMPUTING · PROJECT 4</p>
+      <h1>EC2 Lifecycle Manager</h1>
+      <p class="subtitle">Scheduled resource monitoring and cost control</p>
+    </div>
+    <div class="clock-panel">
+      <span class="muted">Controller time</span>
+      <strong id="current-time">Loading...</strong>
+      <span id="timezone">Timezone: loading...</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="summary-grid">
+      <article class="summary-card">
+        <span>Total environments</span>
+        <strong id="total-count">—</strong>
+      </article>
+      <article class="summary-card">
+        <span>Running</span>
+        <strong id="running-count">—</strong>
+      </article>
+      <article class="summary-card">
+        <span>Stopped</span>
+        <strong id="stopped-count">—</strong>
+      </article>
+      <article class="summary-card">
+        <span>Destroyed</span>
+        <strong id="destroyed-count">—</strong>
+      </article>
+    </section>
+
+    <section class="section-heading">
+      <div>
+        <h2>Environment status</h2>
+        <p>Live status and scheduled lifecycle actions</p>
+      </div>
+      <span id="refresh-time" class="muted">Waiting for first refresh</span>
+    </section>
+
+    <section id="environment-grid" class="environment-grid">
+      <p class="loading">Loading environment information...</p>
+    </section>
+
+    <section class="history-section">
+      <div class="section-heading">
+        <div>
+          <h2>Recent lifecycle activity</h2>
+          <p>Most recent recorded action</p>
+        </div>
+      </div>
+      <div id="last-action" class="activity-card">No action recorded yet.</div>
+    </section>
+
+    <section class="history-section">
+      <div class="section-heading">
+        <div>
+          <h2>Destroyed environment history</h2>
+          <p>Preserved records after resource removal</p>
+        </div>
+      </div>
+      <div id="destroyed-history" class="activity-card">No destroyed environments recorded.</div>
+    </section>
+  </main>
+
+  <footer>
+    <span>Project 4 — Scheduled EC2 Cost-Control and Resource Lifecycle Manager</span>
+    <span>Automatic refresh: every 30 seconds</span>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

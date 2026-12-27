@@ -1,0 +1,8 @@
+{
+  "timestamp": "2026-12-27T19:46:36+00:00",
+  "environment": "test",
+  "workspace": "test",
+  "action": "destroy",
+  "target": "REDACTED",
+  "result": "SUCCESS"
+}
