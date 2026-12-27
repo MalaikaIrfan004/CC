@@ -1,0 +1,46 @@
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+terraform.rc
+.terraformrc
+terraform.tfvars
+terraform.tfvars.json
+*.auto.tfvars
+*.auto.tfvars.json
+
+# Credentials and secrets
+.env
+.env.*
+!.env.example
+.aws/
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+secrets/
+credentials
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Logs and generated status
+logs/*.log
+dashboard/data/status.json
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
