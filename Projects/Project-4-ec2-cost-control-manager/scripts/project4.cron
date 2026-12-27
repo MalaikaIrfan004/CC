@@ -1,0 +1,12 @@
+# Project 4 - EC2 Cost-Control Manager
+SHELL=/bin/bash
+HOME=/home/PROJECT_USER
+PATH=/usr/local/bin:/usr/bin:/bin
+CRON_TZ=Asia/Karachi
+MAILTO=""
+
+# Evaluate lifecycle conditions every minute in safe preview mode.
+* * * * * /bin/bash /path/to/Project-4-ec2-cost-control-manager/scripts/start-scheduled.sh --dry-run >> /path/to/project4-logs/cron.log 2>&1
+* * * * * /bin/bash /path/to/Project-4-ec2-cost-control-manager/scripts/stop-scheduled.sh --dry-run >> /path/to/project4-logs/cron.log 2>&1
+* * * * * /bin/bash /path/to/Project-4-ec2-cost-control-manager/scripts/destroy-expired.sh --dry-run >> /path/to/project4-logs/cron.log 2>&1
+* * * * * /bin/bash /path/to/Project-4-ec2-cost-control-manager/scripts/generate-status.sh >> /path/to/project4-logs/cron.log 2>&1
