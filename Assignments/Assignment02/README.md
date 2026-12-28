@@ -1,7 +1,3 @@
-```bash
-cd ~/CC
-
-cat > Assignments/Assignment02/README.md <<'EOF'
 Assignment 02: Deploy a Multi-Tier Web Stack with Terraform and Nginx
 Deadline: 30 December 2026
 Total marks: 100
@@ -781,5 +777,3 @@ Nginx: Upstream servers and the backup option
 Nginx: Reverse proxy and cache configuration
 Nginx: Rate limiting and status codes
 curl: Verify a TLS certificate
-EOF
-```
